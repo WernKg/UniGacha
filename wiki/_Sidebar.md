@@ -1,5 +1,6 @@
 ### 📖 UniGacha
 - [🏠 Trang chủ (Home)](Home.md)
+- [🎮 Cẩm nang Chi tiết (Gameplay)](Gameplay-Guide.md)
 - [⌨️ Lệnh & Quyền hạn](Commands-and-Permissions.md)
 - [⚙️ Cấu hình (Configuration)](Configuration.md)
 - [🔌 Placeholders & Tích hợp](Placeholders-and-Hooks.md)
@@ -17,7 +18,7 @@
 - [UniTuTien-Augments](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniTuTien-Augments/Home.md)
 - [UniCodex](https://github.com/WernKg/UniCodex/blob/main/wiki/Home.md)
 - [Uni-TuTienCore](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/Home.md)
-- [UniGacha](https://github.com/WernKg/UniGacha/blob/main/wiki/Home.md) **(đang xem)**
+- [UniGacha](Home.md) **(đang xem)**
 - [UniItemEvolution](https://github.com/WernKg/UniItemEvolution/blob/main/wiki/Home.md)
 - [UniMysteryBox](https://github.com/WernKg/UniMysteryBox/blob/main/wiki/Home.md)
 - [UniAdventurers-Path](https://github.com/WernKg/UniAdventurers-Path/blob/main/wiki/Home.md)
